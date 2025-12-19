@@ -1,16 +1,53 @@
-# React + Vite
+# 🌤️ WeatherVerse - Modern Weather Dashboard
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+WeatherVerse adalah aplikasi pemantauan cuaca real-time yang dibangun dengan **React**, **Vite**, dan **Tailwind CSS**. Aplikasi ini memungkinkan pengguna mencari lokasi di seluruh dunia untuk mendapatkan detail cuaca saat ini, grafik suhu 24 jam, hingga perkiraan cuaca 7 hari ke depan.
 
-Currently, two official plugins are available:
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) (or [oxc](https://oxc.rs) when used in [rolldown-vite](https://vite.dev/guide/rolldown)) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
 
-## React Compiler
+## 🚀 Fitur Utama
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+* **Pencarian Lokasi Global**: Cari cuaca di kota mana pun di seluruh dunia.
+* **Peta Interaktif**: Integrasi dengan `Leaflet` untuk visualisasi lokasi yang akurat.
+* **Grafik Suhu**: Visualisasi data suhu per jam menggunakan `Recharts`.
+* **Detail Cuaca Lengkap**: Informasi Kelembapan, Kecepatan Angin, dan Indeks UV.
+* **Desain Responsif**: Pengalaman pengguna yang mulus di perangkat mobile, tablet, maupun desktop.
+* **Performa Cepat**: Dibangun di atas Vite untuk pengalaman pengembangan dan runtime yang sangat cepat.
 
-## Expanding the ESLint configuration
+## 🛠️ Stack Teknologi
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+* **Frontend**: [React](https://reactjs.org/) + [Vite](https://vitejs.dev/)
+* **Styling**: [Tailwind CSS](https://tailwindcss.com/)
+* **Data Fetching**: [Axios](https://axios-http.com/)
+* **Maps**: [React Leaflet](https://react-leaflet.js.org/)
+* **Charts**: [Recharts](https://recharts.org/)
+* **Linter & Formatter**: [Biome](https://biomejs.dev/) (Tooling modern yang super cepat)
+
+## 📁 Struktur Folder (Best Practice)
+
+Proyek ini mengikuti prinsip *Separation of Concerns* untuk skalabilitas yang lebih baik:
+
+```text
+src/
+├── components/   # UI Reusable (SearchBar, Map, Chart, dll)
+├── hooks/        # Custom logic (useWeather untuk API)
+├── services/     # Konfigurasi API (Axios instance)
+├── utils/        # Fungsi helper (Format tanggal, Leaflet fix)
+└── assets/       # File statis (Gambar/Ikon)
+
+## 📦 Instalasi & Cara Pemakaian
+
+Ikuti langkah berikut untuk menjalankan proyek di mesin lokal Anda:
+
+### 1. Clone & Install
+```bash
+git clone [https://github.com/suwuk/weather-app-react.git](https://github.com/suwuk/weather-app-react.git)
+cd weather-app
+npm install
+
+### 2. Fill The API Key
+i'm using API from [https://www.weatherapi.com/docs/](https://www.weatherapi.com/docs/). Register and get the API Key 
+Fill the VITE_API_KEY=your_api_key with your api key in the .env file
+
+### 3. Run Application
+```bash
+npm run dev
