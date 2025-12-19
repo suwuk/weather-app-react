@@ -33,21 +33,24 @@ src/
 ├── services/     # Konfigurasi API (Axios instance)
 ├── utils/        # Fungsi helper (Format tanggal, Leaflet fix)
 └── assets/       # File statis (Gambar/Ikon)
+```
 
 ## 📦 Instalasi & Cara Pemakaian
 
 Ikuti langkah berikut untuk menjalankan proyek di mesin lokal Anda:
 
 ### 1. Clone & Install
-```bash
+```sh
 git clone [https://github.com/suwuk/weather-app-react.git](https://github.com/suwuk/weather-app-react.git)
 cd weather-app
 npm install
+```
 
 ### 2. Fill The API Key
-i'm using API from [https://www.weatherapi.com/docs/](https://www.weatherapi.com/docs/). Register and get the API Key 
-Fill the VITE_API_KEY=your_api_key with your api key in the .env file
+Saya menggunakan API dari [https://www.weatherapi.com/docs/](https://www.weatherapi.com/docs/). Register dan get API Key nya
+isi VITE_API_KEY=your_api_key dengan api key kalian di .env file
 
 ### 3. Run Application
-```bash
+```sh
 npm run dev
+```
