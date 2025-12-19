@@ -41,7 +41,7 @@ Ikuti langkah berikut untuk menjalankan proyek di mesin lokal Anda:
 
 ### 1. Clone & Install
 ```sh
-git clone [https://github.com/suwuk/weather-app-react.git](https://github.com/suwuk/weather-app-react.git)
+git clone https://github.com/suwuk/weather-app-react.git
 cd weather-app
 npm install
 ```
